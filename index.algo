@@ -1,0 +1,29 @@
+Algorithm AnalyzeSentence
+
+BEGIN
+    length := 0
+    words := 1
+    vowels := 0
+
+    Read ch   // Read the first character
+
+    WHILE (ch ≠ '.') DO
+        length := length + 1
+
+        IF ch = ' ' THEN
+            words := words + 1
+        END_IF
+
+        IF ch IN ['a','e','i','o','u','A','E','I','O','U'] THEN
+            vowels := vowels + 1
+        END_IF
+
+        Read ch   // Read next character
+    END_WHILE
+
+    length := length + 1   // Count the final point
+
+    Write "Length of sentence: ", length
+    Write "Number of words: ", words
+    Write "Number of vowels: ", vowels
+END
